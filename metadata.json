@@ -1,0 +1,6 @@
+{
+  "name": "Reno Notice Board",
+  "description": "A production-grade Notice Board web application supporting complete CRUD functionality for Reno Platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
