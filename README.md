@@ -241,10 +241,10 @@ Smile Singh
 MCA Graduate
 
 GitHub:
-https://github.com/YOUR_USERNAME
+https://github.com/Smiilesingh
 
 LinkedIn:
-https://linkedin.com/in/YOUR_PROFILE
+https://www.linkedin.com/in/smile-singh-148884349/
 
 ---
 
